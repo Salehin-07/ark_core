@@ -479,7 +479,7 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/ark
+git clone https://github.com/YOUR_USERNAME/ark_core
 cd ark
 
 # Install in development mode
