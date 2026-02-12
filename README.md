@@ -82,7 +82,7 @@ UV is a fast Python package installer and resolver. It's the recommended way to 
 pip install uv
 
 # Clone the repository
-git clone https://github.com/Salehin-07/ark
+git clone https://github.com/Salehin-07/ark_core
 cd ark
 
 # Copy and configure environment variables
